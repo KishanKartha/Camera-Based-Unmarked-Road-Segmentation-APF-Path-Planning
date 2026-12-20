@@ -15,6 +15,12 @@ A lightweight, CPU-only monocular vision pipeline for **unmarked road segmentati
 
 ---
 
+## Citation
+
+If you find this code, methodology, or report useful in your research or projects, please cite it as:
+
+> K. Kartha, "Camera Based Perception and Path Planning for Autonomous Vehicles," M.Sc. project report, Indian Institute of Information Technology and Management–Kerala (IIITM-K), Cochin University of Science and Technology, Thiruvananthapuram, India, Jul. 2022. [Online]. Available: https://github.com/KishanKartha/unmarked-road-segmentation-apf
+
 ## Why This Project?
 
 Deep semantic segmentation models (such as Cityscapes-trained DeepLabV3) struggle on unmarked interlocking-paver roads, puddle reflections, and tree shadows—and run too slowly on bare edge CPUs without neural accelerators. This project tackles both constraints using two classical, interpretable computer vision modules:
@@ -216,11 +222,3 @@ unmarked-road-segmentation-apf/
     ├── region_growing_golfcart.py
     └── pathplanner_for_pi.py
 ```
-
----
-
-## Citation
-
-If you find this code, methodology, or report useful in your research or projects, please cite it as:
-
-> K. Kartha, "Camera Based Perception and Path Planning for Autonomous Vehicles," M.Sc. project report, Indian Institute of Information Technology and Management–Kerala (IIITM-K), Cochin University of Science and Technology, Thiruvananthapuram, India, Jul. 2022. [Online]. Available: https://github.com/KishanKartha/unmarked-road-segmentation-apf
