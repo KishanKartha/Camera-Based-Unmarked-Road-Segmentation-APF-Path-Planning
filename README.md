@@ -219,9 +219,8 @@ unmarked-road-segmentation-apf/
 
 ---
 
-## Thesis Reference & Acknowledgments
+## Citation
 
-* **Project Title:** *Camera Based Perception and Path Planning for Autonomous Vehicles* (MSc Computer Science Final Semester Project, January–July 2022)
-* **Author:** Kishan Kartha
-* **Institution:** Indian Institute of Information Technology and Management–Kerala (IIITM-K), Cochin University of Science and Technology (CUSAT)
-* **Full Report:** [`docs/Kishankartha_Projectreport_finalsem.pdf`](docs/Kishankartha_Projectreport_finalsem.pdf)  
+If you find this code, methodology, or report useful in your research or projects, please cite it as:
+
+> K. Kartha, "Camera Based Perception and Path Planning for Autonomous Vehicles," M.Sc. project report, Indian Institute of Information Technology and Management–Kerala (IIITM-K), Cochin University of Science and Technology, Thiruvananthapuram, India, Jul. 2022. [Online]. Available: https://github.com/KishanKartha/unmarked-road-segmentation-apf
