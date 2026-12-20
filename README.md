@@ -224,5 +224,4 @@ unmarked-road-segmentation-apf/
 * **Project Title:** *Camera Based Perception and Path Planning for Autonomous Vehicles* (MSc Computer Science Final Semester Project, January–July 2022)
 * **Author:** Kishan Kartha
 * **Institution:** Indian Institute of Information Technology and Management–Kerala (IIITM-K), Cochin University of Science and Technology (CUSAT)
-* **Supervisor:** Dr. Alex Pappachan James, Professor, IIITM-K
 * **Full Report:** [`docs/Kishankartha_Projectreport_finalsem.pdf`](docs/Kishankartha_Projectreport_finalsem.pdf)  
